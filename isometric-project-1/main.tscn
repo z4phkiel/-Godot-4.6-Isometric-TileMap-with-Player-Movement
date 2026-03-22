@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bjp6j64rfhfn6"]
+
+[ext_resource type="PackedScene" uid="uid://dd8jmswllemw4" path="res://tile_map.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://c1uidi2m58r0m" path="res://character_body_2d.tscn" id="2_0xm2m"]
+
+[node name="main" type="Node2D" unique_id=1756989198]
+
+[node name="TileMap" parent="." unique_id=75169431 instance=ExtResource("1_ig7tw")]
+position = Vector2(298, 302)
+
+[node name="CharacterBody2D" parent="TileMap" unique_id=1925009043 instance=ExtResource("2_0xm2m")]
+position = Vector2(10, -42)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1388055269]
+position = Vector2(567, 305)
+zoom = Vector2(1.5, 1.5)
